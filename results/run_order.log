@@ -1,0 +1,226 @@
+core siap ✅  (kode inti diambil dari 01_experiment_v5_2.py; data dicari di /tmp/p2_repo/data)
+p3core siap ✅  Paper 2: /tmp/p2_repo | metode Paper 3: ['HHO-I', 'SMA-I', 'HYB-P', 'HYB-I', 'HYB-IA', 'HYB-IAR', 'HYB-IA-HBS', 'HYB-IA-BSH', 'HYB-IR']
+p4_order siap ✅  urutan: ['ORD-BHS', 'ORD-BSH', 'ORD-HBS', 'ORD-HSB', 'ORD-SBH', 'ORD-SHB'] | porsi per algoritma: {'BFO': 0.3, 'HHO': 0.5, 'SMA': 0.2}
+Versi pustaka: {'numpy': '2.1.3', 'sklearn': '1.6.1', 'xgboost': '3.4.1', 'scipy': '1.16.3', 'pandas': '2.2.3'}
+Cek reproduksi Breast_IR-orig_cv5x1_run00: default CV wF1 = 0.9605035201 vs Paper 2 0.9605035201 → IDENTIK ✅
+Hash file beku Paper 3:
+  src/hybrid.py: SAMA ✅
+  src/p3core.py: SAMA ✅
+Cek reproduksi Lung_IR-orig_cv5x1_run00: default CV wF1 = 0.8866558523 vs Paper 2 0.8866558523 → IDENTIK ✅
+Output → /kaggle/working/results/p4_order | unit: 140 | worker: 4 | B-H-S: dari HYB-IR Paper 3
+Tidak ada checkpoint sebelumnya untuk dipulihkan
+14 pekerjaan, 0 sudah ada checkpoint, 14 dijalankan dengan 4 worker; tidak memulai pekerjaan baru setelah 10.5 jam
+✅ [1/14] Cervical_IR-6_cv5x1_run00__ordanchor  2.1 mnt | total 2.2 mnt
+✅ [2/14] Cervical_IR-12_cv5x1_run00__ordanchor  2.2 mnt | total 2.3 mnt
+✅ [3/14] Cervical_IR-3_cv5x1_run00__ordanchor  2.5 mnt | total 2.5 mnt
+✅ [4/14] Cervical_IR-orig_cv5x1_run00__ordanchor  2.5 mnt | total 2.5 mnt
+✅ [5/14] Breast_IR-orig_cv5x1_run00__ordanchor  2.4 mnt | total 4.7 mnt
+✅ [6/14] Cervical_IR-20_cv5x1_run00__ordanchor  3.0 mnt | total 5.2 mnt
+✅ [7/14] Breast_IR-6_cv5x1_run00__ordanchor  3.2 mnt | total 5.8 mnt
+✅ [8/14] Breast_IR-3_cv5x1_run00__ordanchor  3.6 mnt | total 6.1 mnt
+✅ [9/14] Lung_IR-orig_cv5x1_run00__ordanchor  1.2 mnt | total 6.4 mnt
+✅ [10/14] Thyroid_IR-orig_cv5x1_run00__ordanchor  1.4 mnt | total 7.6 mnt
+✅ [11/14] Thyroid_IR-3_cv5x1_run00__ordanchor  1.5 mnt | total 7.8 mnt
+✅ [12/14] Lung_IR-3_cv5x1_run00__ordanchor  2.4 mnt | total 8.2 mnt
+✅ [13/14] Breast_IR-12_cv5x1_run00__ordanchor  3.8 mnt | total 8.5 mnt
+✅ [14/14] Thyroid_IR-6_cv5x1_run00__ordanchor  1.3 mnt | total 8.9 mnt
+Selesai dalam 8.9 menit. Sisa: 0 → SEMUA SELESAI
+Cek anchor ORD-BHS vs HYB-IR Paper 3: 14/14 unit identik, 0 tanpa pembanding (selisih maks 0.00e+00)
+140 pekerjaan, 0 sudah ada checkpoint, 140 dijalankan dengan 4 worker; tidak memulai pekerjaan baru setelah 10.5 jam
+✅ [1/140] Cervical_IR-6_cv5x1_run00__order  7.7 mnt | total 7.7 mnt
+✅ [2/140] Cervical_IR-3_cv5x1_run00__order  9.7 mnt | total 9.7 mnt
+✅ [3/140] Cervical_IR-12_cv5x1_run00__order  16.9 mnt | total 16.9 mnt
+✅ [4/140] Cervical_IR-orig_cv5x1_run00__order  20.5 mnt | total 20.5 mnt
+✅ [5/140] Cervical_IR-20_cv5x1_run00__order  17.5 mnt | total 25.2 mnt
+✅ [6/140] Breast_IR-orig_cv5x1_run00__order  24.5 mnt | total 34.2 mnt
+✅ [7/140] Breast_IR-3_cv5x1_run00__order  18.2 mnt | total 35.1 mnt
+✅ [8/140] Breast_IR-6_cv5x1_run00__order  15.4 mnt | total 35.8 mnt
+✅ [9/140] Breast_IR-12_cv5x1_run00__order  16.5 mnt | total 41.7 mnt
+✅ [10/140] Lung_IR-orig_cv5x1_run00__order  10.0 mnt | total 44.1 mnt
+✅ [11/140] Lung_IR-3_cv5x1_run00__order  10.7 mnt | total 45.8 mnt
+✅ [12/140] Thyroid_IR-orig_cv5x1_run00__order  11.4 mnt | total 47.2 mnt
+✅ [13/140] Thyroid_IR-3_cv5x1_run00__order  12.9 mnt | total 54.5 mnt
+✅ [14/140] Cervical_IR-orig_cv5x1_run01__order  9.2 mnt | total 55.0 mnt
+✅ [15/140] Thyroid_IR-6_cv5x1_run00__order  11.8 mnt | total 55.9 mnt
+✅ [16/140] Cervical_IR-3_cv5x1_run01__order  9.9 mnt | total 57.2 mnt
+✅ [17/140] Cervical_IR-6_cv5x1_run01__order  5.6 mnt | total 60.2 mnt
+✅ [18/140] Cervical_IR-20_cv5x1_run01__order  10.3 mnt | total 66.2 mnt
+✅ [19/140] Cervical_IR-12_cv5x1_run01__order  14.0 mnt | total 69.0 mnt
+✅ [20/140] Breast_IR-3_cv5x1_run01__order  11.0 mnt | total 71.1 mnt
+✅ [21/140] Breast_IR-orig_cv5x1_run01__order  17.6 mnt | total 74.8 mnt
+✅ [22/140] Breast_IR-6_cv5x1_run01__order  12.5 mnt | total 78.7 mnt
+✅ [23/140] Lung_IR-orig_cv5x1_run01__order  9.2 mnt | total 80.4 mnt
+✅ [24/140] Breast_IR-12_cv5x1_run01__order  11.6 mnt | total 80.6 mnt
+✅ [25/140] Lung_IR-3_cv5x1_run01__order  7.8 mnt | total 82.6 mnt
+✅ [26/140] Thyroid_IR-orig_cv5x1_run01__order  6.8 mnt | total 85.6 mnt
+✅ [27/140] Thyroid_IR-3_cv5x1_run01__order  7.5 mnt | total 87.8 mnt
+✅ [28/140] Thyroid_IR-6_cv5x1_run01__order  9.5 mnt | total 90.1 mnt
+✅ [29/140] Cervical_IR-orig_cv5x1_run02__order  11.8 mnt | total 94.4 mnt
+✅ [30/140] Cervical_IR-3_cv5x1_run02__order  9.5 mnt | total 95.1 mnt
+✅ [31/140] Cervical_IR-6_cv5x1_run02__order  10.5 mnt | total 98.4 mnt
+✅ [32/140] Cervical_IR-12_cv5x1_run02__order  13.8 mnt | total 103.9 mnt
+✅ [33/140] Cervical_IR-20_cv5x1_run02__order  16.4 mnt | total 110.7 mnt
+✅ [34/140] Breast_IR-orig_cv5x1_run02__order  17.0 mnt | total 112.1 mnt
+✅ [35/140] Breast_IR-3_cv5x1_run02__order  21.2 mnt | total 119.5 mnt
+✅ [36/140] Lung_IR-orig_cv5x1_run02__order  8.3 mnt | total 120.5 mnt
+✅ [37/140] Breast_IR-6_cv5x1_run02__order  17.9 mnt | total 121.8 mnt
+✅ [38/140] Lung_IR-3_cv5x1_run02__order  9.3 mnt | total 128.8 mnt
+✅ [39/140] Breast_IR-12_cv5x1_run02__order  18.9 mnt | total 129.6 mnt
+✅ [40/140] Thyroid_IR-orig_cv5x1_run02__order  9.3 mnt | total 129.8 mnt
+✅ [41/140] Thyroid_IR-3_cv5x1_run02__order  13.9 mnt | total 135.7 mnt
+✅ [42/140] Thyroid_IR-6_cv5x1_run02__order  8.6 mnt | total 137.3 mnt
+✅ [43/140] Cervical_IR-3_cv5x1_run03__order  12.9 mnt | total 142.7 mnt
+✅ [44/140] Cervical_IR-6_cv5x1_run03__order  8.8 mnt | total 144.5 mnt
+✅ [45/140] Cervical_IR-orig_cv5x1_run03__order  19.7 mnt | total 149.3 mnt
+✅ [46/140] Cervical_IR-12_cv5x1_run03__order  16.9 mnt | total 154.3 mnt
+✅ [47/140] Breast_IR-3_cv5x1_run03__order  11.9 mnt | total 161.2 mnt
+✅ [48/140] Cervical_IR-20_cv5x1_run03__order  22.9 mnt | total 165.6 mnt
+✅ [49/140] Breast_IR-6_cv5x1_run03__order  15.3 mnt | total 169.6 mnt
+✅ [50/140] Breast_IR-orig_cv5x1_run03__order  27.7 mnt | total 172.2 mnt
+✅ [51/140] Lung_IR-orig_cv5x1_run03__order  8.2 mnt | total 173.8 mnt
+✅ [52/140] Thyroid_IR-orig_cv5x1_run03__order  6.4 mnt | total 178.6 mnt
+✅ [53/140] Breast_IR-12_cv5x1_run03__order  19.1 mnt | total 180.3 mnt
+✅ [54/140] Lung_IR-3_cv5x1_run03__order  11.3 mnt | total 180.9 mnt
+✅ [55/140] Thyroid_IR-3_cv5x1_run03__order  9.2 mnt | total 183.0 mnt
+✅ [56/140] Thyroid_IR-6_cv5x1_run03__order  8.0 mnt | total 186.6 mnt
+✅ [57/140] Cervical_IR-3_cv5x1_run04__order  8.1 mnt | total 189.0 mnt
+✅ [58/140] Cervical_IR-orig_cv5x1_run04__order  15.4 mnt | total 195.6 mnt
+✅ [59/140] Cervical_IR-12_cv5x1_run04__order  9.7 mnt | total 196.3 mnt
+✅ [60/140] Cervical_IR-6_cv5x1_run04__order  13.9 mnt | total 196.9 mnt
+✅ [61/140] Cervical_IR-20_cv5x1_run04__order  10.7 mnt | total 199.7 mnt
+✅ [62/140] Breast_IR-orig_cv5x1_run04__order  17.0 mnt | total 212.7 mnt
+✅ [63/140] Breast_IR-3_cv5x1_run04__order  21.5 mnt | total 217.7 mnt
+✅ [64/140] Breast_IR-12_cv5x1_run04__order  19.7 mnt | total 219.4 mnt
+✅ [65/140] Lung_IR-3_cv5x1_run04__order  6.6 mnt | total 224.3 mnt
+✅ [66/140] Lung_IR-orig_cv5x1_run04__order  13.2 mnt | total 225.8 mnt
+✅ [67/140] Breast_IR-6_cv5x1_run04__order  33.0 mnt | total 229.9 mnt
+✅ [68/140] Thyroid_IR-orig_cv5x1_run04__order  11.0 mnt | total 230.4 mnt
+✅ [69/140] Thyroid_IR-6_cv5x1_run04__order  9.2 mnt | total 235.0 mnt
+✅ [70/140] Thyroid_IR-3_cv5x1_run04__order  11.9 mnt | total 236.2 mnt
+✅ [71/140] Cervical_IR-6_cv5x1_run05__order  6.7 mnt | total 241.7 mnt
+✅ [72/140] Cervical_IR-3_cv5x1_run05__order  11.6 mnt | total 242.0 mnt
+✅ [73/140] Cervical_IR-orig_cv5x1_run05__order  19.5 mnt | total 249.4 mnt
+✅ [74/140] Cervical_IR-12_cv5x1_run05__order  15.4 mnt | total 251.6 mnt
+✅ [75/140] Breast_IR-orig_cv5x1_run05__order  17.6 mnt | total 259.6 mnt
+✅ [76/140] Cervical_IR-20_cv5x1_run05__order  18.0 mnt | total 259.7 mnt
+✅ [77/140] Lung_IR-orig_cv5x1_run05__order  10.2 mnt | total 269.9 mnt
+✅ [78/140] Breast_IR-6_cv5x1_run05__order  19.8 mnt | total 271.4 mnt
+✅ [79/140] Breast_IR-3_cv5x1_run05__order  23.9 mnt | total 273.3 mnt
+✅ [80/140] Breast_IR-12_cv5x1_run05__order  14.1 mnt | total 273.7 mnt
+✅ [81/140] Lung_IR-3_cv5x1_run05__order  8.8 mnt | total 278.7 mnt
+✅ [82/140] Thyroid_IR-6_cv5x1_run05__order  9.6 mnt | total 283.3 mnt
+✅ [83/140] Thyroid_IR-orig_cv5x1_run05__order  14.0 mnt | total 285.4 mnt
+✅ [84/140] Thyroid_IR-3_cv5x1_run05__order  12.3 mnt | total 285.5 mnt
+✅ [85/140] Cervical_IR-3_cv5x1_run06__order  8.9 mnt | total 292.2 mnt
+✅ [86/140] Cervical_IR-6_cv5x1_run06__order  12.0 mnt | total 297.4 mnt
+✅ [87/140] Cervical_IR-orig_cv5x1_run06__order  19.5 mnt | total 298.1 mnt
+✅ [88/140] Cervical_IR-12_cv5x1_run06__order  16.9 mnt | total 302.5 mnt
+✅ [89/140] Cervical_IR-20_cv5x1_run06__order  13.7 mnt | total 305.9 mnt
+✅ [90/140] Breast_IR-3_cv5x1_run06__order  16.2 mnt | total 314.4 mnt
+✅ [91/140] Breast_IR-6_cv5x1_run06__order  13.2 mnt | total 315.7 mnt
+✅ [92/140] Breast_IR-orig_cv5x1_run06__order  21.2 mnt | total 318.6 mnt
+✅ [93/140] Lung_IR-orig_cv5x1_run06__order  7.7 mnt | total 322.1 mnt
+✅ [94/140] Lung_IR-3_cv5x1_run06__order  7.0 mnt | total 322.7 mnt
+✅ [95/140] Thyroid_IR-orig_cv5x1_run06__order  6.6 mnt | total 325.2 mnt
+✅ [96/140] Breast_IR-12_cv5x1_run06__order  22.0 mnt | total 327.9 mnt
+✅ [97/140] Thyroid_IR-3_cv5x1_run06__order  5.9 mnt | total 328.0 mnt
+✅ [98/140] Thyroid_IR-6_cv5x1_run06__order  10.4 mnt | total 333.1 mnt
+✅ [99/140] Cervical_IR-3_cv5x1_run07__order  7.4 mnt | total 335.3 mnt
+✅ [100/140] Cervical_IR-6_cv5x1_run07__order  10.4 mnt | total 338.3 mnt
+✅ [101/140] Cervical_IR-orig_cv5x1_run07__order  15.9 mnt | total 341.1 mnt
+✅ [102/140] Breast_IR-orig_cv5x1_run07__order  13.1 mnt | total 351.4 mnt
+✅ [103/140] Cervical_IR-20_cv5x1_run07__order  18.7 mnt | total 354.0 mnt
+✅ [104/140] Cervical_IR-12_cv5x1_run07__order  21.5 mnt | total 354.6 mnt
+✅ [105/140] Lung_IR-orig_cv5x1_run07__order  8.2 mnt | total 362.9 mnt
+✅ [106/140] Breast_IR-3_cv5x1_run07__order  24.5 mnt | total 365.6 mnt
+✅ [107/140] Lung_IR-3_cv5x1_run07__order  9.6 mnt | total 372.5 mnt
+✅ [108/140] Breast_IR-12_cv5x1_run07__order  20.5 mnt | total 374.5 mnt
+✅ [109/140] Breast_IR-6_cv5x1_run07__order  27.7 mnt | total 379.1 mnt
+✅ [110/140] Thyroid_IR-orig_cv5x1_run07__order  14.4 mnt | total 379.9 mnt
+✅ [111/140] Thyroid_IR-3_cv5x1_run07__order  12.3 mnt | total 384.8 mnt
+✅ [112/140] Thyroid_IR-6_cv5x1_run07__order  12.6 mnt | total 387.1 mnt
+✅ [113/140] Cervical_IR-3_cv5x1_run08__order  11.1 mnt | total 391.0 mnt
+✅ [114/140] Cervical_IR-12_cv5x1_run08__order  8.8 mnt | total 395.9 mnt
+✅ [115/140] Cervical_IR-orig_cv5x1_run08__order  21.2 mnt | total 400.3 mnt
+✅ [116/140] Cervical_IR-6_cv5x1_run08__order  15.7 mnt | total 400.5 mnt
+✅ [117/140] Breast_IR-orig_cv5x1_run08__order  11.6 mnt | total 407.5 mnt
+✅ [118/140] Cervical_IR-20_cv5x1_run08__order  17.5 mnt | total 408.5 mnt
+✅ [119/140] Breast_IR-6_cv5x1_run08__order  8.8 mnt | total 409.3 mnt
+✅ [120/140] Breast_IR-3_cv5x1_run08__order  13.3 mnt | total 413.6 mnt
+✅ [121/140] Lung_IR-3_cv5x1_run08__order  7.2 mnt | total 416.4 mnt
+✅ [122/140] Lung_IR-orig_cv5x1_run08__order  12.3 mnt | total 420.9 mnt
+✅ [123/140] Breast_IR-12_cv5x1_run08__order  13.7 mnt | total 421.2 mnt
+✅ [124/140] Thyroid_IR-3_cv5x1_run08__order  8.3 mnt | total 424.8 mnt
+✅ [125/140] Thyroid_IR-orig_cv5x1_run08__order  13.5 mnt | total 427.2 mnt
+✅ [126/140] Thyroid_IR-6_cv5x1_run08__order  8.7 mnt | total 429.6 mnt
+✅ [127/140] Cervical_IR-3_cv5x1_run09__order  11.7 mnt | total 436.5 mnt
+✅ [128/140] Cervical_IR-6_cv5x1_run09__order  9.9 mnt | total 437.1 mnt
+✅ [129/140] Cervical_IR-orig_cv5x1_run09__order  20.8 mnt | total 442.0 mnt
+✅ [130/140] Cervical_IR-12_cv5x1_run09__order  25.8 mnt | total 455.4 mnt
+✅ [131/140] Cervical_IR-20_cv5x1_run09__order  22.4 mnt | total 459.0 mnt
+✅ [132/140] Breast_IR-orig_cv5x1_run09__order  38.0 mnt | total 475.1 mnt
+✅ [133/140] Breast_IR-6_cv5x1_run09__order  28.1 mnt | total 483.5 mnt
+✅ [134/140] Lung_IR-orig_cv5x1_run09__order  9.3 mnt | total 484.3 mnt
+✅ [135/140] Breast_IR-12_cv5x1_run09__order  27.2 mnt | total 486.2 mnt
+✅ [136/140] Breast_IR-3_cv5x1_run09__order  47.7 mnt | total 489.6 mnt
+✅ [137/140] Lung_IR-3_cv5x1_run09__order  11.5 mnt | total 495.0 mnt
+✅ [138/140] Thyroid_IR-orig_cv5x1_run09__order  13.9 mnt | total 498.3 mnt
+✅ [139/140] Thyroid_IR-6_cv5x1_run09__order  8.9 mnt | total 498.5 mnt
+✅ [140/140] Thyroid_IR-3_cv5x1_run09__order  12.4 mnt | total 498.6 mnt
+Selesai dalam 498.6 menit. Sisa: 0 → SEMUA SELESAI
+
+=== UJI URUTAN FASE — 140 unit lengkap, 14 kondisi | BHS: HYB-IR Paper 3 (blok hyb2)
+
+Porsi evaluasi per algoritma (median; harus BFO 81 / HHO 135 / SMA 54 di semua urutan):
+         evals_BFO  evals_HHO  evals_SMA
+arm                                     
+ORD-BHS       81.0      135.0       54.0
+ORD-BSH       81.0      135.0       54.0
+ORD-HBS       81.0      135.0       54.0
+ORD-HSB       81.0      135.0       54.0
+ORD-SBH       81.0      135.0       54.0
+ORD-SHB       81.0      135.0       54.0
+
+[reeval_cv_wf1] Friedman: N = 14, k = 6, friedman_chi2 = 23.92, friedman_p = 0.0002251, kendall_W = 0.3417, nemenyi_CD = 2.015
+Peringkat rata-rata (1 = terbaik): {'ORD-BHS': 2.57, 'ORD-BSH': 5.07, 'ORD-HBS': 2.21, 'ORD-HSB': 3.14, 'ORD-SBH': 3.57, 'ORD-SHB': 4.43}
+              pair  median_delta   ci_lo  ci_hi  wins  losses  p_diff  p_tost  p_diff_holm  p_tost_holm
+ORD-BHS vs ORD-BSH        0.0045  0.0018 0.0065    11       3  0.0040  0.9608       0.0201       1.0000
+ORD-BHS vs ORD-HBS        0.0006 -0.0021 0.0029     8       6  0.6698  0.0676       0.6698       0.3381
+ORD-BHS vs ORD-HSB        0.0025 -0.0010 0.0038     9       5  0.1531  0.4516       0.3567       1.0000
+ORD-BHS vs ORD-SBH        0.0031 -0.0019 0.0052     9       5  0.1189  0.5484       0.3567       1.0000
+ORD-BHS vs ORD-SHB        0.0044  0.0012 0.0055    11       3  0.0052  0.9235       0.0210       1.0000
+
+Deskriptif per urutan (median unit):
+         reeval_cv_wf1  ho_wf1  reeval_cv_mcc  winners_curse  xpl_mean  xpl_auc  evals_to_95pct  final_real_frac_at_lower
+arm                                                                                                                      
+ORD-BHS         0.8878  0.9090         0.6168         0.0023   40.5741  40.2939           141.0                    0.1111
+ORD-BSH         0.8864  0.9038         0.6104         0.0020   40.8236  41.0468           134.0                    0.2222
+ORD-HBS         0.8875  0.9100         0.6183         0.0025   30.7820  23.3268           131.5                    0.1111
+ORD-HSB         0.8895  0.9058         0.6151         0.0022   29.4574  21.2848            79.5                    0.0000
+ORD-SBH         0.8850  0.9037         0.6256         0.0014   34.0050  28.8918           149.5                    0.1111
+ORD-SHB         0.8846  0.9041         0.6072         0.0017   28.6211  21.3083           102.0                    0.0000
+
+Leave-one-dataset-out (metrik utama):
+tanpa_dataset  N  friedman_p  rank_BHS rank_terbaik  dmed_vs_ORD-BSH  dmed_vs_ORD-HBS  dmed_vs_ORD-HSB  dmed_vs_ORD-SBH  dmed_vs_ORD-SHB
+       Breast 10      0.0014    2.2000      ORD-BHS           0.0062           0.0013           0.0031           0.0044           0.0051
+     Cervical  9      0.0904    3.0000      ORD-HBS           0.0038           0.0009           0.0021           0.0003           0.0027
+         Lung 12      0.0004    2.5833      ORD-HBS           0.0045           0.0006           0.0025           0.0031           0.0044
+      Thyroid 11      0.0003    2.5455      ORD-HBS           0.0059           0.0003           0.0021           0.0039           0.0046
+
+Profil komponen invarian (Paper 3): {'n': 140, 'HHO_I_xpl_mean': 26.2952, 'SMA_I_xpl_mean': 19.4653, 'HHO_I_lebih_eksploratif': 135, 'p_wilcoxon': 0.0}
+
+>>> KEPUTUSAN A: Urutan berpengaruh (Friedman p = 0.000225); BHS dalam kelompok terbaik dan lebih baik bermakna dari ORD-BSH, ORD-SHB → klaim urutan boleh dibawa ke konfirmasi Paper 4.
+
+SISA PEKERJAAN: 0
+core siap ✅  (kode inti diambil dari 01_experiment_v5_2.py; data dicari di /tmp/p2_repo/data)
+p3core siap ✅  Paper 2: /tmp/p2_repo | metode Paper 3: ['HHO-I', 'SMA-I', 'HYB-P', 'HYB-I', 'HYB-IA', 'HYB-IAR', 'HYB-IA-HBS', 'HYB-IA-BSH', 'HYB-IR']
+p4_order siap ✅  urutan: ['ORD-BHS', 'ORD-BSH', 'ORD-HBS', 'ORD-HSB', 'ORD-SBH', 'ORD-SHB'] | porsi per algoritma: {'BFO': 0.3, 'HHO': 0.5, 'SMA': 0.2}
+core siap ✅  (kode inti diambil dari 01_experiment_v5_2.py; data dicari di /tmp/p2_repo/data)
+p3core siap ✅  Paper 2: /tmp/p2_repo | metode Paper 3: ['HHO-I', 'SMA-I', 'HYB-P', 'HYB-I', 'HYB-IA', 'HYB-IAR', 'HYB-IA-HBS', 'HYB-IA-BSH', 'HYB-IR']
+p4_order siap ✅  urutan: ['ORD-BHS', 'ORD-BSH', 'ORD-HBS', 'ORD-HSB', 'ORD-SBH', 'ORD-SHB'] | porsi per algoritma: {'BFO': 0.3, 'HHO': 0.5, 'SMA': 0.2}
+core siap ✅  (kode inti diambil dari 01_experiment_v5_2.py; data dicari di /tmp/p2_repo/data)
+p3core siap ✅  Paper 2: /tmp/p2_repo | metode Paper 3: ['HHO-I', 'SMA-I', 'HYB-P', 'HYB-I', 'HYB-IA', 'HYB-IAR', 'HYB-IA-HBS', 'HYB-IA-BSH', 'HYB-IR']
+p4_order siap ✅  urutan: ['ORD-BHS', 'ORD-BSH', 'ORD-HBS', 'ORD-HSB', 'ORD-SBH', 'ORD-SHB'] | porsi per algoritma: {'BFO': 0.3, 'HHO': 0.5, 'SMA': 0.2}
+core siap ✅  (kode inti diambil dari 01_experiment_v5_2.py; data dicari di /tmp/p2_repo/data)
+p3core siap ✅  Paper 2: /tmp/p2_repo | metode Paper 3: ['HHO-I', 'SMA-I', 'HYB-P', 'HYB-I', 'HYB-IA', 'HYB-IAR', 'HYB-IA-HBS', 'HYB-IA-BSH', 'HYB-IR']
+p4_order siap ✅  urutan: ['ORD-BHS', 'ORD-BSH', 'ORD-HBS', 'ORD-HSB', 'ORD-SBH', 'ORD-SHB'] | porsi per algoritma: {'BFO': 0.3, 'HHO': 0.5, 'SMA': 0.2}

@@ -1,0 +1,158 @@
+{
+  "sumber_BHS": "HYB-IR Paper 3 (blok hyb2)",
+  "unit_lengkap": 140,
+  "kondisi": 14,
+  "reeval_cv_wf1": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 23.918367346938737,
+      "friedman_p": 0.00022509680270417504,
+      "kendall_W": 0.3416909620991248,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 2.571,
+      "ORD-BSH": 5.071,
+      "ORD-HBS": 2.214,
+      "ORD-HSB": 3.143,
+      "ORD-SBH": 3.571,
+      "ORD-SHB": 4.429
+    }
+  },
+  "ho_wf1": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 17.45454545454541,
+      "friedman_p": 0.0037137390305894092,
+      "kendall_W": 0.2493506493506487,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 3.429,
+      "ORD-BSH": 3.821,
+      "ORD-HBS": 1.893,
+      "ORD-HSB": 3.321,
+      "ORD-SBH": 4.357,
+      "ORD-SHB": 4.179
+    }
+  },
+  "reeval_cv_mcc": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 3.2244897959183163,
+      "friedman_p": 0.6654205860598523,
+      "kendall_W": 0.04606413994169023,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 2.929,
+      "ORD-BSH": 4.0,
+      "ORD-HBS": 3.357,
+      "ORD-HSB": 3.214,
+      "ORD-SBH": 3.714,
+      "ORD-SHB": 3.786
+    }
+  },
+  "winners_curse": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 7.673469387755063,
+      "friedman_p": 0.17517330307114604,
+      "kendall_W": 0.10962099125364375,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 3.714,
+      "ORD-BSH": 3.143,
+      "ORD-HBS": 4.071,
+      "ORD-HSB": 3.643,
+      "ORD-SBH": 2.429,
+      "ORD-SHB": 4.0
+    }
+  },
+  "xpl_mean": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 64.93877551020404,
+      "friedman_p": 1.1539938676529006e-12,
+      "kendall_W": 0.9276967930029149,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 1.643,
+      "ORD-BSH": 1.357,
+      "ORD-HBS": 4.143,
+      "ORD-HSB": 5.214,
+      "ORD-SBH": 3.0,
+      "ORD-SHB": 5.643
+    }
+  },
+  "xpl_auc": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 65.22448979591832,
+      "friedman_p": 1.0067806113313297e-12,
+      "kendall_W": 0.9317784256559759,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 1.786,
+      "ORD-BSH": 1.214,
+      "ORD-HBS": 4.143,
+      "ORD-HSB": 5.286,
+      "ORD-SBH": 3.0,
+      "ORD-SHB": 5.571
+    }
+  },
+  "evals_to_95pct": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 18.571428571428555,
+      "friedman_p": 0.0023092696344063374,
+      "kendall_W": 0.2653061224489794,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 4.357,
+      "ORD-BSH": 4.214,
+      "ORD-HBS": 4.071,
+      "ORD-HSB": 2.143,
+      "ORD-SBH": 3.786,
+      "ORD-SHB": 2.429
+    }
+  },
+  "final_real_frac_at_lower": {
+    "global_": {
+      "N": 14.0,
+      "k": 6.0,
+      "friedman_chi2": 46.22931442080374,
+      "friedman_p": 8.156309760133926e-09,
+      "kendall_W": 0.6604187774400534,
+      "nemenyi_CD": 2.015046026590288
+    },
+    "mean_rank": {
+      "ORD-BHS": 4.071,
+      "ORD-BSH": 5.107,
+      "ORD-HBS": 3.679,
+      "ORD-HSB": 1.857,
+      "ORD-SBH": 4.571,
+      "ORD-SHB": 1.714
+    }
+  },
+  "keputusan": "A",
+  "alasan": "Urutan berpengaruh (Friedman p = 0.000225); BHS dalam kelompok terbaik dan lebih baik bermakna dari ORD-BSH, ORD-SHB \u2192 klaim urutan boleh dibawa ke konfirmasi Paper 4.",
+  "profil_komponen": {
+    "n": 140,
+    "HHO_I_xpl_mean": 26.29517567527337,
+    "SMA_I_xpl_mean": 19.46525710185515,
+    "HHO_I_lebih_eksploratif": 135,
+    "p_wilcoxon": 7.525257953609502e-24
+  }
+}

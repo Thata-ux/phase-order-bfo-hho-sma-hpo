@@ -1,0 +1,22 @@
+{
+  "HHO_before_SMA_reeval_cv_wf1": {
+    "median_delta": 0.00197473099215123,
+    "wins": 13,
+    "n": 14,
+    "p_wilcoxon": 0.0006103515625
+  },
+  "HHO_before_SMA_ho_wf1": {
+    "median_delta": 0.003520232218971686,
+    "wins": 12,
+    "n": 14,
+    "p_wilcoxon": 0.0040283203125
+  },
+  "BFO_position_reeval_cv_wf1": {
+    "medians": {
+      "first": 0.8838,
+      "middle": 0.8831,
+      "last": 0.8809
+    },
+    "p_friedman": 0.14535570123384634
+  }
+}
