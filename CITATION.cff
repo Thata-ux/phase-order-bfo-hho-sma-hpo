@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite the paper below."
+title: "Does Phase Order Matter? An Order-Permutation Study of a Sequential BFO–HHO–SMA Hybrid for XGBoost Hyperparameter Tuning on Small Imbalanced Cancer Data"
+authors:
+  - family-names: Andika
+    given-names: Tahta Herdian
+    orcid: "https://orcid.org/0000-0001-7009-6114"
+    affiliation: "Doctoral Program of Information Systems, School of Postgraduate Studies, Universitas Diponegoro"
+    email: tahtaherdianandika@students.undip.ac.id
+  - family-names: Widowati
+    affiliation: "Department of Mathematics, Universitas Diponegoro"
+  - family-names: Widodo
+    given-names: Catur Edi
+    affiliation: "Department of Physics, Universitas Diponegoro"
+license: MIT
+repository-code: "https://github.com/Thata-ux/phase-order-bfo-hho-sma-hpo"
+keywords: [hybrid metaheuristics, phase order, hyperparameter optimization, XGBoost, cancer classification, imbalanced data, exploration–exploitation]
+preferred-citation:
+  type: conference-paper
+  title: "Does Phase Order Matter? An Order-Permutation Study of a Sequential BFO–HHO–SMA Hybrid for XGBoost Hyperparameter Tuning on Small Imbalanced Cancer Data"
+  authors:
+    - family-names: Andika
+      given-names: Tahta Herdian
+    - family-names: Widowati
+    - family-names: Widodo
+      given-names: Catur Edi
+  conference:
+    name: "2nd International Conference on Connected Intelligence for Industrial Applications (CI2A 2027)"
+  year: 2027
+  status: submitted
